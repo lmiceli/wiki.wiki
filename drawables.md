@@ -1,6 +1,6 @@
 # border in all but one side
 
-`<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android" >
     <!-- Border -->
     <item>
@@ -16,4 +16,4 @@
             <solid android:color="#ffafafaf"></solid>
         </shape> 
     </item>
-</layer-list>`
+</layer-list>
