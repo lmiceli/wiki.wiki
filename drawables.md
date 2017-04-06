@@ -1,19 +1,19 @@
 # border in all but one side
 
-<?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android" >
-    <!-- Border -->
-    <item>
-        <shape>
-            <solid android:color="#f000"></solid>
-        </shape>
-    </item>
-    <!-- Body -->
-    <item android:left="2dip"
-          android:top="2dp"
-          android:right="2dp">
-        <shape>
-            <solid android:color="#ffafafaf"></solid>
-        </shape> 
-    </item>
-</layer-list>
+	<?xml version="1.0" encoding="utf-8"?>
+	<layer-list xmlns:android="http://schemas.android.com/apk/res/android" >
+		<!-- Border -->
+		<item>
+			<shape>
+				<solid android:color="#f000"></solid>
+			</shape>
+		</item>
+		<!-- Body -->
+		<item android:left="2dip"
+			  android:top="2dp"
+			  android:right="2dp">
+			<shape>
+				<solid android:color="#ffafafaf"></solid>
+			</shape> 
+		</item>
+	</layer-list>
