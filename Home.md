@@ -1,1 +1,3 @@
-Welcome to the wiki wiki!
+need to keep this and bitbucket synced or move data from bitbucket here
+
+https://bitbucket.org/android_lm/android_learning/wiki/Home
