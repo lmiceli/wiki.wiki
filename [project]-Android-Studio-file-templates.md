@@ -1,6 +1,11 @@
 # here only data I will use on the project: build mvp file templates
 
-* step 1: sdos core
+* 1: sdos core
+  * i probably wont follow the one activity one component rule
+
+  1.1 create a first time setup (adds dependencies) or a base project and a create activity one.
+
+
 * step 2: make templates for my best practice app
 
 
