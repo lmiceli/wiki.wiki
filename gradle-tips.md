@@ -1,0 +1,2 @@
+# otros
+# deshabilitar antivirus
