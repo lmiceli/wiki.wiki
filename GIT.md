@@ -1,4 +1,5 @@
 ## delete branch locally and remote
+http://stackoverflow.com/a/227026
 
 git branch --merged
 
