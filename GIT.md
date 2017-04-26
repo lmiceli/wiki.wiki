@@ -1,12 +1,20 @@
-# configurar .gitconfig y encontrar el archivo en windows (luego usar los alias que tengo en gist)
+## delete branch locally and remote
+
+git branch --merged
+git push origin --delete <branch_name>
+git branch -d <branch_name>
+
+
+## configurar .gitconfig y encontrar el archivo en windows (luego usar los alias que tengo en gist)
+
 git config --list --show-origin
 
-# rebase from origin
+## rebase from origin
 
 git pull --rebase origin master (or development)
 
 
-# git hooks (no commit)
+## git hooks (no commit)
 
 as per 
 http://jakemccrary.com/blog/2015/05/31/use-git-pre-commit-hooks-to-stop-unwanted-commits/
