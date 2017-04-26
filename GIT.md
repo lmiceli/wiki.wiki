@@ -1,7 +1,9 @@
 ## delete branch locally and remote
 
 git branch --merged
+
 git push origin --delete <branch_name>
+
 git branch -d <branch_name>
 
 
