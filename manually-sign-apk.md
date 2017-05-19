@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/10930331/how-to-sign-an-already-compiled-apk
