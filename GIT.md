@@ -1,3 +1,10 @@
+https://www.youtube.com/watch?v=t4c2Dde9yi0
+
+# autocompletion 
+
+curl -O https://raw.githubusercontent.com/git/git/master/contrib/completion/git-completion.bash
+mv git-completion.bash .git-completion.bash
+
 ## delete branch locally and remote
 http://stackoverflow.com/a/227026
 
