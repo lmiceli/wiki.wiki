@@ -6,13 +6,13 @@ https://proandroiddev.com/the-little-secret-of-android-animatelayoutchanges-e4ca
 
 ### full code (min api 16)
 
-`
+```
 horizontalContainer.getLayoutTransition()
             .enableTransitionType(LayoutTransition.CHANGING);
         // equivalent to animateLayoutChanges = true
         cancelView.setLayoutTransition(new LayoutTransition());
 
         cancelView.getLayoutTransition().setStartDelay(LayoutTransition.CHANGE_DISAPPEARING, 0);
-`
+```
 
 
