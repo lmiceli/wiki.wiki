@@ -42,8 +42,12 @@ https://tygertec.com/git-hooks-practical-uses-windows/
 git config --global core.hooksPath '~/.githooks'
 
 this file in: C:\Users\leonardo.miceli\.git-templates\pre-commit (no extension NO LO USES)
+
+
 or 
-C:\Users\leonardo.miceli\.githooks\pre-commit (ESTE SI)
+
+
+## C:\Users\leonardo.miceli\\.githooks\pre-commit (ESTE SI)
 
 	#!C:/Program\ Files/Git/usr/bin/sh.exe
 
