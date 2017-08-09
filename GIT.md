@@ -24,12 +24,16 @@ git config --list --show-origin
 git pull --rebase origin master (or development)
 
 
-## git hooks (no commit)
+## git hooks (nocommit)
 
 as per 
 http://jakemccrary.com/blog/2015/05/31/use-git-pre-commit-hooks-to-stop-unwanted-commits/
 and
+
+
 https://tygertec.com/git-hooks-practical-uses-windows/
+
+## el segundo es importante O NO FUNCIONA EN WINDOWS
 
 ### had to create it and changed first line and use the newr hook configuration
 
@@ -39,51 +43,52 @@ this file in: C:\Users\leonardo.miceli\.git-templates\pre-commit (no extension)
 or 
 C:\Users\leonardo.miceli\.githooks\pre-commit
 
-`#!C:/Program\ Files/Git/usr/bin/sh.exe
+	#!C:/Program\ Files/Git/usr/bin/sh.exe
 
-if git rev-parse --verify HEAD >/dev/null 2>&1
-then
-    against=HEAD
-else
-    # Initial commit: diff against an empty tree object
-    against=$(git hash-object -t tree /dev/null)
-fi
+	if git rev-parse --verify HEAD >/dev/null 2>&1
+	then
+		against=HEAD
+	else
+		# Initial commit: diff against an empty tree object
+		against=$(git hash-object -t tree /dev/null)
+	fi
 
-patch_filename=$(mktemp -t commit_hook_changes.XXXXXX)
-git diff --exit-code --binary --ignore-submodules --no-color > $patch_filename
-has_unstaged_changes=$?
+	patch_filename=$(mktemp -t commit_hook_changes.XXXXXX)
+	git diff --exit-code --binary --ignore-submodules --no-color > $patch_filename
+	has_unstaged_changes=$?
 
-if [ $has_unstaged_changes -ne 0 ]; then
-    echo "Stashing unstaged changes in $patch_filename."
-    git checkout -- .
-fi
+	if [ $has_unstaged_changes -ne 0 ]; then
+		echo "Stashing unstaged changes in $patch_filename."
+		git checkout -- .
+	fi
 
-quit() {
-    if [ $has_unstaged_changes -ne 0 ]; then
-        git apply $patch_filename
-        if [ $? -ne 0 ]; then
-            git checkout -- .
-            git apply $patch_filename
-        fi
-    fi
+	quit() {
+		if [ $has_unstaged_changes -ne 0 ]; then
+			git apply $patch_filename
+			if [ $? -ne 0 ]; then
+				git checkout -- .
+				git apply $patch_filename
+			fi
+		fi
 
-    exit $1
-}
+		exit $1
+	}
 
 
-# Redirect output to stderr.
-exec 1>&2
+	# Redirect output to stderr.
+	exec 1>&2
 
-files_with_nocommit=$(git diff --cached --name-only --diff-filter=ACM $against | xargs grep -i "nocommit" -l | tr '\n' ' ')
+	files_with_nocommit=$(git diff --cached --name-only --diff-filter=ACM $against | xargs grep -i "nocommit" -l | tr '\n' ' ')
 
-if [ "x${files_with_nocommit}x" != "xx" ]; then
-    tput setaf 1
-    echo "File being committed with 'nocommit' in it:"
-    echo $files_with_nocommit | tr ' ' '\n'
-    tput sgr0
-    quit 1
-fi
+	if [ "x${files_with_nocommit}x" != "xx" ]; then
+		tput setaf 1
+		echo "File being committed with 'nocommit' in it:"
+		echo $files_with_nocommit | tr ' ' '\n'
+		tput sgr0
+		quit 1
+	fi
 
-quit 0`
+	quit 0
+
 
 
