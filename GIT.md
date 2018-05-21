@@ -1,5 +1,9 @@
 https://www.youtube.com/watch?v=t4c2Dde9yi0
 
+# windows config 
+
+C:\Program Files\Git\etc\profile.d
+
 # autocompletion 
 
 curl -O https://raw.githubusercontent.com/git/git/master/contrib/completion/git-completion.bash
